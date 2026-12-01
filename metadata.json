@@ -1,0 +1,6 @@
+{
+  "name": "TrackTN — GPS Voiture & Moto Tunisie",
+  "description": "أجهزة تتبع GPS للسيارات (290 د.ت) والدراجات النارية (260 د.ت) في تونس — تتبع لحظي، إيقاف المحرك عن بُعد، وتركيب مخفي في 24 ولاية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
